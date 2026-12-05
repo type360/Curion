@@ -1,0 +1,8 @@
+spring:
+  xxl:
+    job:
+      enabled: true
+      adminAddresses: http://${curion.xxl-job.url}/xxl-job-admin/
+      appName: ${curion.xxl-job.appName}
+      accessToken: ${curion.xxl-job.accessToken}
+

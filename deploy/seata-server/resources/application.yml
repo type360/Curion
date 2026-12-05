@@ -1,0 +1,39 @@
+server:
+  port: 7091
+
+spring:
+  application:
+    name: seata-server
+
+logging:
+  config: classpath:logback-spring.xml
+  file:
+    path: /seata-server/logs/seata
+
+console:
+  user:
+    username: 改成你自己的Seata账号
+    password: 改成你自己的Seata密码
+seata:
+  config:
+    type: nacos
+    nacos:
+      server-addr: nacos:8848
+      namespace: seata_server
+      group: seata
+      data-id: seataServer.properties
+
+  registry:
+    type: nacos
+    nacos:
+      application: seata-server
+      server-addr: nacos:8848
+      group: seata
+      namespace: seata_server
+      # tc集群名称
+      cluster: default
+  security:
+    secretKey: 改成你自己的Seata密钥
+    tokenValidityInMilliseconds: 1800000
+    ignore:
+      urls: /,/**/*.css,/**/*.js,/**/*.html,/**/*.map,/**/*.svg,/**/*.png,/**/*.ico,/console-fe/public/**,/api/v1/auth/login

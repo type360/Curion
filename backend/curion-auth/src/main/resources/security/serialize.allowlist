@@ -1,0 +1,3 @@
+cn.hollis.curion.api.collection.model.CollectionVO
+cn.hollis.curion.api.box.model.BlindBoxVO
+cn.hollis.curion.api.collection.model.HeldCollectionVO

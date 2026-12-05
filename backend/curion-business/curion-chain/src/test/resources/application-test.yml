@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: curion-test
+  config:
+    import: classpath:test.yml
+curion:
+  chain:
+    type: WEN_CHANG

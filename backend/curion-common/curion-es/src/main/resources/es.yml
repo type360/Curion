@@ -1,0 +1,11 @@
+spring:
+  elasticsearch:
+    enable: ${curion.elasticsearch.enable}
+    uris: http://${curion.elasticsearch.url}
+    username: ${curion.elasticsearch.username}
+    password: ${curion.elasticsearch.password}
+easy-es:
+  enable: ${curion.elasticsearch.enable}
+  address : ${curion.elasticsearch.url}
+  username: ${curion.elasticsearch.username}
+  password: ${curion.elasticsearch.password}

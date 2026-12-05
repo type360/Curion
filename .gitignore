@@ -1,0 +1,21 @@
+# 构建产物
+**/target/
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/local.properties
+*.apk
+*.aab
+*.log
+**/build_log.txt
+**/gradle_log.txt
+
+# 运行时数据
+deploy/**/data/
+deploy/**/logs/
+
+# 本地环境文件
+.env
+.env.*

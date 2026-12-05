@@ -1,0 +1,56 @@
+spring:
+  application:
+    name: @application.name@
+  config:
+    import: classpath:base.yml,classpath:cache.yml,classpath:config.yml
+  cloud:
+    sentinel:
+      transport:
+        dashboard: ${curion.sentinel.url}
+      datasource:
+        flow:
+          nacos:
+            server-addr: ${curion.nacos.server.url}
+            data-id: gateway-flow-rules
+            group-id: SENTINEL_GROUP
+            rule-type: GW_FLOW
+    gateway:
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Origin, RETAIN_UNIQUE
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedHeaders: '*'
+            allowedMethods: '*'
+            allowedOrigins: '*'
+      routes:
+        - id: curion-auth
+          uri: lb://curion-auth
+          predicates:
+            - Path=/auth/**,/token/**
+        - id: curion-business
+          uri: lb://curion-business
+          predicates:
+            - Path=/trade/**,/order/**,/user/**,/collection/**,/wxPay/**,/box/**
+#        - id: curion-collection
+#          uri: lb://curion-collection
+#          predicates:
+#            - Path=/collection/**
+#        - id: curion-order
+#          uri: lb://curion-order
+#          predicates:
+#            - Path=/order/**
+#        - id: curion-trade
+#          uri: lb://curion-trade
+#          predicates:
+#            - Path=/trade/**
+#        - id: curion-user
+#          uri: lb://curion-user
+#          predicates:
+#            - Path=/user/**
+#        - id: curion-pay
+#          uri: lb://curion-pay
+#          predicates:
+#            - Path=/wxPay/**
+server:
+  port: 8081

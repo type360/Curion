@@ -1,0 +1,18 @@
+[
+  {
+  "resource": "curion-auth",
+  "limitApp": "default",
+  "grade": 1,
+  "count": 1000.0,
+  "strategy": 0,
+  "controlBehavior": 0
+  },
+  {
+  "resource": "curion-business",
+  "limitApp": "default",
+  "grade": 1,
+  "count": 35000.0,
+  "strategy": 0,
+  "controlBehavior": 0
+  }
+]

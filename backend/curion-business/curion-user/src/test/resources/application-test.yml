@@ -1,0 +1,13 @@
+spring:
+  config:
+    import: classpath:test.yml,classpath:cache.yml
+  auth:
+    host: https://dfidveri.market.alicloudapi.com
+    path: /verify_id_name
+    appcode: xxxx
+  oss:
+    enabled: true
+    bucket: 改成你自己的OSS_Bucket
+    endPoint: https://oss-cn-hangzhou.aliyuncs.com
+    accessKey: 改成你自己的阿里云AccessKeyId
+    accessSecret: 改成你自己的阿里云AccessSecret

@@ -1,0 +1,7 @@
+spring:
+  oss:
+    enabled: true
+    bucket: xxx
+    endPoint: https://oss-cn-hangzhou.aliyuncs.com
+    accessKey: xxx
+    accessSecret: xxx

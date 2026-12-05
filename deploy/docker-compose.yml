@@ -1,0 +1,115 @@
+services:
+  mysql:
+    image: mysql:8.4.1
+    container_name: mysql-8
+    environment:
+      - MYSQL_ROOT_PASSWORD=改成你自己的数据库或Redis密码
+      - TZ=Asia/Shanghai
+      - SET_CONTAINER_TIMEZONE=true
+      - CONTAINER_TIMEZONE=Asia/Shanghai
+      - MYSQL_CHARACTER_SET_SERVER=utf8mb4
+      - MYSQL_COLLATION_SERVER=utf8mb4_unicode_ci
+    volumes:
+      - ${PWD}/mysql/config:/etc/mysql/conf.d
+      - ${PWD}/mysql/data:/var/lib/mysql
+      - ${PWD}/mysql/logs:/var/log/mysql
+      - ${PWD}/mysql/init:/docker-entrypoint-initdb.d
+      - /etc/localtime:/etc/localtime:ro
+    ports:
+      - 3306:3306
+    restart: always
+    healthcheck:
+      test: [ "CMD", "mysqladmin" ,"ping", "-h", "localhost" ]
+      interval: 5s
+      timeout: 10s
+      retries: 10
+  redis:
+    image: redis:latest
+    container_name: redis
+    restart: always
+    ports:
+      - 6379:6379
+    volumes:
+      - ${PWD}/redis/config/redis.conf:/usr/local/etc/redis/redis.conf:rw
+      - ${PWD}/redis/data:/data:rw
+    command:
+      /bin/bash -c "redis-server /usr/local/etc/redis/redis.conf"
+  nacos:
+    image: nacos/nacos-server:v2.5.1
+    container_name: nacos
+    env_file:
+      - ${PWD}/nacos/env/nacos-standlone-mysql.env
+    volumes:
+      - ${PWD}/nacos/logs/:/home/nacos/logs
+    ports:
+      - "8848:8848"
+      - "9848:9848"
+    restart: always
+    depends_on:
+      mysql:
+        condition: service_healthy
+  namesrv:
+    image: apache/rocketmq:5.2.0
+    container_name: rmqnamesrv
+    environment:
+      - JAVA_OPT_EXT=-Xms512m -Xmx1g -XX:MetaspaceSize=128m -XX:MaxMetaspaceSize=320m
+    ports:
+      - 9876:9876
+    # volumes:
+    #   - ${PWD}/rocketMQ/data/namesrv/logs:/home/rocketmq/logs
+    command: sh mqnamesrv -n 改成你自己的服务器IP:9876
+  broker:
+    image: apache/rocketmq:5.2.0
+    container_name: rmqbroker
+    environment:
+      - JAVA_OPT_EXT=-Xms512m -Xmx1g -XX:MetaspaceSize=128m -XX:MaxMetaspaceSize=320m
+    ports:
+      - 10909:10909
+      - 10911:10911
+      - 10912:10912
+    volumes:
+    #   - ${PWD}/rocketMQ/data/broker/logs:/home/rocketmq/logs
+    #   - ${PWD}/rocketMQ/data/broker/store:/home/rocketmq/store
+      - ${PWD}/rocketMQ/data/broker/conf/broker.conf:/home/rocketmq/rocketmq-5.2.0/conf/broker.conf
+    command: sh mqbroker -n 改成你自己的服务器IP:9876  -c /home/rocketmq/rocketmq-5.2.0/conf/broker.conf
+    depends_on:
+      - namesrv
+  rocketmq-dashboard:
+    image: apacherocketmq/rocketmq-dashboard:2.0.0
+    container_name: rocketmq-dashboard
+    environment:
+      - JAVA_OPTS=-Drocketmq.namesrv.addr=改成你自己的服务器IP:9876
+    ports:
+      - "8080:8080"
+    restart: always
+    depends_on:
+      - namesrv
+      - broker
+  xxl-job:
+    image: xuxueli/xxl-job-admin:2.4.1
+    container_name: xxl-job
+    volumes:
+      - ${PWD}/xxl-job/config/application.properties:/application.properties
+    ports:
+      - "8082:8080"
+      - "23333:8080"
+    restart: always
+    depends_on:
+      mysql:
+        condition: service_healthy
+  seata-server:
+    image: seataio/seata-server:2.0.0
+    container_name: seata-server
+    environment:
+      - STORE_MODE=db
+      - SEATA_IP=改成你自己的服务器IP
+      - SEATA_PORT=8091
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ${PWD}/seata-server/resources/application.yml:/seata-server/resources/application.yml
+      - ${PWD}/seata-server/logs:/seata-server/logs
+    ports:
+      - "7091:7091"
+      - "8091:8091"
+    restart: always
+                                                 

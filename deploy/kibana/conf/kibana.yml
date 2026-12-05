@@ -1,0 +1,8 @@
+server.name: kibana
+server.port: 5601
+server.host: 0.0.0.0
+elasticsearch.hosts: [ "http://es:9200" ]
+elasticsearch.username: "test"
+elasticsearch.password: "改成你自己的ES密码"
+xpack.monitoring.ui.container.elasticsearch.enabled: true
+i18n.locale: "zh-CN"

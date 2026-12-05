@@ -1,0 +1,6 @@
+spring:
+  data:
+    redis:
+      host: 改成你自己的服务器IP
+      port: 6379 # Redis服务器连接端口
+      password: 改成你自己的数据库或Redis密码  # Redis服务器连接密码（默认为空）
