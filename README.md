@@ -1,6 +1,6 @@
 # Curion 数字藏品平台
 
-Curion 是一个基于 **Spring Cloud Alibaba** 的 NFT 数字藏品交易平台，包含后端微服务、用户端 App、管理端 App 以及 Docker Compose 部署包。
+Curion 是一个基于 **Spring Cloud Alibaba** 的数字藏品交易平台，包含后端微服务、用户端 App、管理端 App 以及 Docker Compose 部署包。
 
 > ⚠️ 本仓库为脱敏版本：所有服务器地址、账号、密码、AccessKey、密钥等均已替换为 `改成你自己的xxx` 占位符，运行前必须替换为你自己的配置。
 
@@ -18,12 +18,6 @@ Curion 是一个基于 **Spring Cloud Alibaba** 的 NFT 数字藏品交易平台
 | 数据 | MySQL、Redis、Elasticsearch |
 | 前端 | Flutter（用户端 / 管理端） |
 | 部署 | Docker Compose |
-
-## 项目架构
-
-![系统架构](backend/curion-config/pics/系统架构.png)
-
-![业务架构](backend/curion-config/pics/业务架构.png)
 
 ## 目录结构
 
