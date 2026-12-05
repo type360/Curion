@@ -19,7 +19,7 @@
     <rect x="240" y="232" width="320" height="52" rx="10" fill="#ffffff" stroke="#e8b95a" stroke-width="1.5"/>
     <text x="400" y="264" text-anchor="middle" font-size="14" fill="#1f2d3d">Spring Cloud Gateway（鉴权 / 路由）</text>
     <rect x="640" y="232" width="320" height="52" rx="10" fill="#ffffff" stroke="#e8b95a" stroke-width="1.5"/>
-    <text x="800" y="264" text-anchor="middle" font-size="14" fill="#1f2d3d">Nacos + LoadBalancer 负载均衡</text>
+    <text x="800" y="264" text-anchor="middle" font-size="14" fill="#1f2d3d">Spring Cloud LoadBalancer（实例分发）</text>
 
     <!-- 业务服务层 -->
     <rect x="40" y="322" width="1120" height="200" rx="14" fill="#eafaf1" stroke="#a8dfc0" stroke-width="1.5"/>
