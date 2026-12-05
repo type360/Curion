@@ -7,5 +7,5 @@ package cn.hollis.curion.api.notice.constant;
  */
 public class NoticeConstant {
 
-    public static final String CAPTCHA_KEY_PREFIX = "nft:turbo:captcha:";
+    public static final String CAPTCHA_KEY_PREFIX = "curion:captcha:";
 }

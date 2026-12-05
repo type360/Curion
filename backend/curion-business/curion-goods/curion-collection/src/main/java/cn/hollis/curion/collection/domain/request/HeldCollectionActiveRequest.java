@@ -14,9 +14,9 @@ import lombok.*;
 public class HeldCollectionActiveRequest extends BaseHeldCollectionRequest {
 
     /**
-     * 'nftId'
+     * 'assetId'
      */
-    private String nftId;
+    private String assetId;
 
     /**
      * 'txHash'

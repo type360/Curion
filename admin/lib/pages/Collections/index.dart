@@ -440,7 +440,7 @@ class _CollectionsPageState extends State<CollectionsPage> {
       cells: [
         Row(
           children: [
-            NftThumb(url: item.cover, size: 44, fallback: item.name),
+            CoverThumb(url: item.cover, size: 44, fallback: item.name),
             const SizedBox(width: 12),
             Expanded(
               child: Column(
@@ -525,7 +525,7 @@ class _CollectionsPageState extends State<CollectionsPage> {
           ),
           child: Row(
             children: [
-              NftThumb(url: item.cover, size: 52, fallback: item.name),
+              CoverThumb(url: item.cover, size: 52, fallback: item.name),
               const SizedBox(width: 11),
               Expanded(
                 child: Column(

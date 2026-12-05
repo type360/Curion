@@ -65,9 +65,9 @@ public class HeldCollectionVO implements Serializable {
     private String serialNo;
 
     /**
-     * 'nft唯一编号'
+     * '链上资产唯一编号'
      */
-    private String nftId;
+    private String assetId;
 
     /**
      * '上一个持有人id'

@@ -53,7 +53,7 @@ public class HeldCollectionServiceTest extends GoodsBaseTest {
         HeldCollectionActiveRequest heldCollectionActiveRequest = new HeldCollectionActiveRequest();
         heldCollectionActiveRequest.setHeldCollectionId(heldCollection.getId().toString());
         heldCollectionActiveRequest.setIdentifier(heldCollection.getId().toString());
-        heldCollectionActiveRequest.setNftId(heldCollection.getId().toString());
+        heldCollectionActiveRequest.setAssetId(heldCollection.getId().toString());
         heldCollectionActiveRequest.setTxHash(heldCollection.getId().toString());
         heldCollectionService.active(heldCollectionActiveRequest);
         // transfer

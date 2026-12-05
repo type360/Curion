@@ -26,7 +26,7 @@ class CollectionGridCard extends StatelessWidget {
               children: [
                 AspectRatio(
                   aspectRatio: 1.08,
-                  child: NftImage(url: item.cover, fallbackText: item.name, radius: const BorderRadius.vertical(top: Radius.circular(20))),
+                  child: CoverImage(url: item.cover, fallbackText: item.name, radius: const BorderRadius.vertical(top: Radius.circular(20))),
                 ),
                 Positioned(
                   left: 10,
@@ -93,7 +93,7 @@ class CollectionWideCard extends StatelessWidget {
       padding: const EdgeInsets.all(12),
       child: Row(
         children: [
-          NftImage(
+          CoverImage(
             url: item.cover,
             width: 82,
             height: 82,
@@ -156,7 +156,7 @@ class HeldCollectionCard extends StatelessWidget {
       onTap: onTap,
       child: Row(
         children: [
-          NftImage(
+          CoverImage(
             url: item.cover,
             width: 88,
             height: 88,
@@ -251,7 +251,7 @@ class OrderCard extends StatelessWidget {
           const Divider(height: 20),
           Row(
             children: [
-              NftImage(
+              CoverImage(
                 url: order.goodsPicUrl,
                 width: 64,
                 height: 64,
@@ -328,7 +328,7 @@ class BlindBoxCard extends StatelessWidget {
               children: [
                 AspectRatio(
                   aspectRatio: 1.2,
-                  child: NftImage(
+                  child: CoverImage(
                     url: box.cover,
                     fallbackText: box.name,
                     radius: const BorderRadius.vertical(top: Radius.circular(20)),

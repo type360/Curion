@@ -19,7 +19,7 @@ public class ChainResultData implements Serializable {
     /**
      * ntf唯一编号
      */
-    private String nftId;
+    private String assetId;
 
     /**
      * 交易哈希

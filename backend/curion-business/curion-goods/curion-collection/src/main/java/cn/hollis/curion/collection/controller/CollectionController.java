@@ -164,7 +164,7 @@ public class CollectionController {
             UserInfo owner = (UserInfo) StpUtil.getSession().get(userId);
             chainProcessRequest.setOwner(owner.getBlockChainUrl());
             chainProcessRequest.setClassId(String.valueOf(heldCollection.getCollectionId()));
-            chainProcessRequest.setNtfId(heldCollection.getNftId());
+            chainProcessRequest.setNtfId(heldCollection.getAssetId());
             var res = chainFacadeService.destroy(chainProcessRequest);
             return Result.success(res.getSuccess());
         }
@@ -212,7 +212,7 @@ public class CollectionController {
             UserInfo owner = (UserInfo) StpUtil.getSession().get(userId);
             request.setOwner(owner.getBlockChainUrl());
             request.setClassId(String.valueOf(heldCollection.getCollectionId()));
-            request.setNtfId(transferHeldCollection.getNftId());
+            request.setNtfId(transferHeldCollection.getAssetId());
             request.setRecipient(recipient.getBlockChainUrl());
             var res = chainFacadeService.transfer(request);
             return Result.success(res.getSuccess());

@@ -74,7 +74,7 @@ public class MockChainServiceImpl extends AbstractChainService {
         response.setResponseMessage("SUCCESS");
         ChainResultData data = new ChainResultData();
         data.setTxHash(UUID.randomUUID().toString());
-        data.setNftId("nftId");
+        data.setAssetId("assetId");
         data.setState(ChainOperateStateEnum.SUCCEED.name());
         response.setData(data);
         return response;

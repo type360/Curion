@@ -138,7 +138,7 @@ public class HeldCollectionService extends ServiceImpl<HeldCollectionMapper, Hel
             return true;
         }
 
-        heldCollection.actived(request.getNftId(), request.getTxHash());
+        heldCollection.actived(request.getAssetId(), request.getTxHash());
         HeldCollectionStream heldCollectionStream = new HeldCollectionStream().generateForActive(heldCollection.getId(), request.getIdentifier());
 
         //用编程式事务代替声明式事务，避免后面MQ发送超时，导致事务回滚
@@ -184,7 +184,7 @@ public class HeldCollectionService extends ServiceImpl<HeldCollectionMapper, Hel
      * 转让上链成功后激活接收方的新持有记录，并刷新持有藏品详情缓存。
      */
     @CacheInvalidate(name = ":held_collection:cache:id:", key = "#heldCollectionId")
-    public Boolean activeTransferredCollection(Long heldCollectionId, String nftId, String txHash) {
+    public Boolean activeTransferredCollection(Long heldCollectionId, String assetId, String txHash) {
         HeldCollection transferCollection = this.getById(heldCollectionId);
         if (null == transferCollection) {
             throw new CollectionException(HELD_COLLECTION_QUERY_FAIL);
@@ -198,7 +198,7 @@ public class HeldCollectionService extends ServiceImpl<HeldCollectionMapper, Hel
             throw new CollectionException(HELD_COLLECTION_QUERY_FAIL);
         }
 
-        transferCollection.actived(nftId, txHash);
+        transferCollection.actived(assetId, txHash);
         return this.updateById(transferCollection);
     }
 
@@ -330,7 +330,7 @@ public class HeldCollectionService extends ServiceImpl<HeldCollectionMapper, Hel
     public List<HeldCollection> pageQueryForChainMint(int pageSize, Long minId) {
         QueryWrapper<HeldCollection> wrapper = new QueryWrapper<>();
         wrapper.in("state", HeldCollectionState.INIT);
-        wrapper.isNull("nft_id");
+        wrapper.isNull("asset_id");
         wrapper.isNull("tx_hash");
         wrapper.isNull("sync_chain_time");
         wrapper.ge("id", minId);

@@ -103,7 +103,7 @@ CREATE TABLE `held_collection`
     `cover`           varchar(256) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '藏品封面地址',
     `purchase_price`  decimal(18, 6)                     DEFAULT NULL COMMENT '购入价格',
     `serial_no`       varchar(256) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '藏品编号',
-    `nft_id`          varchar(256) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '数字藏品唯一编号',
+    `asset_id`          varchar(256) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '数字藏品唯一编号',
     `pre_id`          varchar(128) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '上一个持有人id',
     `user_id`         varchar(128) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '持有人id',
     `state`           varchar(128) CHARACTER SET utf8mb4 DEFAULT NULL COMMENT '状态',

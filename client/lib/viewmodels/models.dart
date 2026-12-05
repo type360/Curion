@@ -131,7 +131,7 @@ class HeldCollectionItem {
   final String rarity;
   final String collectionId;
   final String serialNo;
-  final String nftId;
+  final String assetId;
   final String state;
   final DateTime? holdTime;
   final String bizNo;
@@ -145,7 +145,7 @@ class HeldCollectionItem {
     required this.rarity,
     required this.collectionId,
     required this.serialNo,
-    required this.nftId,
+    required this.assetId,
     required this.state,
     this.holdTime,
     required this.bizNo,
@@ -178,7 +178,7 @@ class HeldCollectionItem {
       rarity: asString(j['rarity']),
       collectionId: asString(j['collectionId']),
       serialNo: asString(j['serialNo']),
-      nftId: asString(j['nftId']),
+      assetId: asString(j['assetId']),
       state: asString(j['state']),
       holdTime: asDate(j['holdTime']),
       bizNo: asString(j['bizNo']),

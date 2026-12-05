@@ -289,7 +289,7 @@ class _DashboardPageState extends State<DashboardPage> {
                 padding: const EdgeInsets.symmetric(vertical: 7),
                 child: Row(
                   children: [
-                    NftThumb(url: item.cover, size: 42, fallback: item.name),
+                    CoverThumb(url: item.cover, size: 42, fallback: item.name),
                     const SizedBox(width: 11),
                     Expanded(
                       child: Column(

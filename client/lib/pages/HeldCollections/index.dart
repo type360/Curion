@@ -61,7 +61,7 @@ class _HeldCollectionsPageState extends State<HeldCollectionsPage> {
             const SizedBox(height: 18),
             Row(
               children: [
-                NftImage(
+                CoverImage(
                   url: item.cover,
                   width: 96,
                   height: 96,
@@ -85,7 +85,7 @@ class _HeldCollectionsPageState extends State<HeldCollectionsPage> {
             ),
             const Divider(height: 30),
             KeyValueRow('藏品编号', item.serialNo.isEmpty ? '--' : item.serialNo),
-            KeyValueRow('链上编号', item.nftId.isEmpty ? '--' : item.nftId),
+            KeyValueRow('链上编号', item.assetId.isEmpty ? '--' : item.assetId),
             KeyValueRow('稀有度', item.rarityLabel),
             KeyValueRow('购入价格', Formatters.money(item.purchasePrice)),
             KeyValueRow('参考价格', Formatters.money(item.referencePrice)),

@@ -87,7 +87,7 @@ class _BoxListPageState extends State<BoxListPage> {
             Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                NftImage(
+                CoverImage(
                   url: box.cover,
                   width: 116,
                   height: 116,
@@ -300,7 +300,7 @@ class _BoxListPageState extends State<BoxListPage> {
             mainAxisSize: MainAxisSize.min,
             children: [
               if (obtained != null) ...[
-                NftImage(
+                CoverImage(
                   url: obtained.cover,
                   width: 130,
                   height: 130,
@@ -498,7 +498,7 @@ class _BoxListPageState extends State<BoxListPage> {
                           children: [
                             AspectRatio(
                               aspectRatio: 1.05,
-                              child: NftImage(
+                              child: CoverImage(
                                 url: box.cover,
                                 fallbackText: box.name,
                                 radius: const BorderRadius.vertical(top: Radius.circular(20)),
@@ -584,7 +584,7 @@ class _BoxListPageState extends State<BoxListPage> {
                   padding: const EdgeInsets.all(12),
                   child: Row(
                     children: [
-                      NftImage(
+                      CoverImage(
                         url: item.cover,
                         width: 82,
                         height: 82,

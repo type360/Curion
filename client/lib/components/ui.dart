@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../theme/app_theme.dart';
 import '../utils/LocalImages.dart';
 
-class NftImage extends StatelessWidget {
+class CoverImage extends StatelessWidget {
   final String url;
   final double? width;
   final double? height;
@@ -11,7 +11,7 @@ class NftImage extends StatelessWidget {
   final BorderRadius? radius;
   final String fallbackText;
 
-  const NftImage({
+  const CoverImage({
     super.key,
     required this.url,
     this.width,

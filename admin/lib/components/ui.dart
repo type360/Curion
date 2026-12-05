@@ -255,13 +255,13 @@ class StatusBadge extends StatelessWidget {
   }
 }
 
-class NftThumb extends StatelessWidget {
+class CoverThumb extends StatelessWidget {
   final String url;
   final double size;
   final double radius;
   final String fallback;
 
-  const NftThumb({
+  const CoverThumb({
     super.key,
     required this.url,
     this.size = 44,

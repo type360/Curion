@@ -327,7 +327,7 @@ class _HomePageState extends State<HomePage> {
               child: Stack(
                 fit: StackFit.expand,
                 children: [
-                  NftImage(url: item.cover, fallbackText: item.name, radius: BorderRadius.circular(22)),
+                  CoverImage(url: item.cover, fallbackText: item.name, radius: BorderRadius.circular(22)),
                   Container(
                     decoration: BoxDecoration(
                       gradient: LinearGradient(

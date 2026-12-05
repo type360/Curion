@@ -61,9 +61,9 @@ public class HeldCollection extends BaseEntity {
     private String serialNo;
 
     /**
-     * 'nft唯一编号'
+     * '链上资产唯一编号'
      */
-    private String nftId;
+    private String assetId;
 
     /**
      * '上一个持有人id'
@@ -129,9 +129,9 @@ public class HeldCollection extends BaseEntity {
         return this;
     }
 
-    public HeldCollection actived(String nftId, String txHash) {
+    public HeldCollection actived(String assetId, String txHash) {
         this.txHash = txHash;
-        this.nftId = nftId;
+        this.assetId = assetId;
         this.syncChainTime = new Date();
         this.state = HeldCollectionState.ACTIVED;
         return this;
@@ -142,12 +142,12 @@ public class HeldCollection extends BaseEntity {
         return this;
     }
 
-    public HeldCollection transfer(Long collectionId, String serialNo, String preId, String userId, String nftId) {
+    public HeldCollection transfer(Long collectionId, String serialNo, String preId, String userId, String assetId) {
         this.collectionId = collectionId;
         this.serialNo = serialNo;
         this.preId = preId;
         this.userId = userId;
-        this.nftId = nftId;
+        this.assetId = assetId;
         this.state = HeldCollectionState.INIT;
         this.holdTime = new Date();
         return this;
@@ -158,7 +158,7 @@ public class HeldCollection extends BaseEntity {
         this.serialNo = heldCollection.getSerialNo();
         this.preId = heldCollection.getUserId();
         this.userId = recipientUserId;
-        this.nftId = heldCollection.getNftId();
+        this.assetId = heldCollection.getAssetId();
         this.state = HeldCollectionState.INIT;
         this.holdTime = new Date();
         this.name = heldCollection.getName();

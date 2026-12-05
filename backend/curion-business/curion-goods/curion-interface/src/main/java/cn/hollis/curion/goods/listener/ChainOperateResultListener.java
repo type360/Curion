@@ -92,14 +92,14 @@ public class ChainOperateResultListener extends AbstractStreamConsumer {
                     HeldCollectionActiveRequest request = new HeldCollectionActiveRequest();
                     request.setHeldCollectionId(chainOperateBody.getBizId());
                     request.setIdentifier(chainOperateBody.getOperateInfoId().toString());
-                    request.setNftId(chainResultData.getNftId());
+                    request.setAssetId(chainResultData.getAssetId());
                     request.setTxHash(chainResultData.getTxHash());
                     result = heldCollectionService.active(request);
                     Assert.isTrue(result, "active held collection failed");
                     break;
                 case COLLECTION_TRANSFER:
                     // 转让上链成功后激活接收方的新持有记录
-                    result = heldCollectionService.activeTransferredCollection(Long.valueOf(chainOperateBody.getBizId()), chainResultData.getNftId(), chainResultData.getTxHash());
+                    result = heldCollectionService.activeTransferredCollection(Long.valueOf(chainOperateBody.getBizId()), chainResultData.getAssetId(), chainResultData.getTxHash());
                     Assert.isTrue(result, "collection transfer failed");
                     break;
                 case COLLECTION_DESTROY:

@@ -210,7 +210,7 @@ class _OrdersPageState extends State<OrdersPage> {
             const SizedBox(height: 18),
             Row(
               children: [
-                NftImage(
+                CoverImage(
                   url: order.goodsPicUrl,
                   width: 70,
                   height: 70,

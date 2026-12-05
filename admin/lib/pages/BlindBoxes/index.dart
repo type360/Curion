@@ -214,7 +214,7 @@ class _BlindBoxesPageState extends State<BlindBoxesPage> {
       cells: [
         Row(
           children: [
-            NftThumb(url: item.cover, size: 44, fallback: item.name),
+            CoverThumb(url: item.cover, size: 44, fallback: item.name),
             const SizedBox(width: 12),
             Expanded(
               child: Column(
@@ -310,7 +310,7 @@ class _BlindBoxesPageState extends State<BlindBoxesPage> {
               children: [
                 Row(
                   children: [
-                    NftThumb(url: item.cover, size: 96, radius: 12, fallback: item.name),
+                    CoverThumb(url: item.cover, size: 96, radius: 12, fallback: item.name),
                     const SizedBox(width: 14),
                     Expanded(
                       child: Column(
@@ -400,7 +400,7 @@ class _BlindBoxesPageState extends State<BlindBoxesPage> {
           ),
           child: Row(
             children: [
-              NftThumb(url: item.cover, size: 52, fallback: item.name),
+              CoverThumb(url: item.cover, size: 52, fallback: item.name),
               const SizedBox(width: 11),
               Expanded(
                 child: Column(

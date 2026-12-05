@@ -104,19 +104,19 @@ public class WenChangChainServiceImplTest extends ChainBaseTest {
         //查询藏品
         ChainQueryRequest queryRequest = new ChainQueryRequest(identifier,identifier);
         var queryRes = wenChangChainService.queryChainResult(queryRequest);
-        Assert.assertTrue(queryRes.getData().getNftId() != null);
+        Assert.assertTrue(queryRes.getData().getAssetId() != null);
         //交易藏品
         ChainProcessRequest transferReq = new ChainProcessRequest();
         transferReq.setIdentifier(String.valueOf(new Date().getTime()));
         transferReq.setRecipient(wenChangChainConfiguration.chainAddrSuper());
-        transferReq.setNtfId(queryRes.getData().getNftId());
+        transferReq.setNtfId(queryRes.getData().getAssetId());
         transferReq.setClassId("id1707124288146");
         transferReq.setOwner("iaa1mrkyyn4slya8x3rw7qez5ujdaemtxl6kyymqjf");
         var transferRes = wenChangChainService.transfer(transferReq);
         Assert.assertTrue(transferRes.getSuccess());
         Thread.sleep(6000);
         queryRes = wenChangChainService.queryChainResult(queryRequest);
-        Assert.assertTrue(queryRes.getData().getNftId() != null);
+        Assert.assertTrue(queryRes.getData().getAssetId() != null);
 
     }
 
@@ -134,11 +134,11 @@ public class WenChangChainServiceImplTest extends ChainBaseTest {
         //查询藏品
         ChainQueryRequest queryRequest = new ChainQueryRequest(identifier,identifier);
         var queryRes = wenChangChainService.queryChainResult(queryRequest);
-        Assert.assertTrue(queryRes.getData().getNftId() != null);
+        Assert.assertTrue(queryRes.getData().getAssetId() != null);
         //交易藏品
         ChainProcessRequest transferReq = new ChainProcessRequest();
         transferReq.setIdentifier(String.valueOf(new Date().getTime()));
-        transferReq.setNtfId(queryRes.getData().getNftId());
+        transferReq.setNtfId(queryRes.getData().getAssetId());
         transferReq.setClassId("id1707124288146");
         transferReq.setOwner("iaa1mrkyyn4slya8x3rw7qez5ujdaemtxl6kyymqjf");
         var transferRes = wenChangChainService.destroy(transferReq);
@@ -146,7 +146,7 @@ public class WenChangChainServiceImplTest extends ChainBaseTest {
         Thread.sleep(6000);
         //查询藏品
         queryRes = wenChangChainService.queryChainResult(queryRequest);
-        Assert.assertTrue(queryRes.getData().getNftId() != null);
+        Assert.assertTrue(queryRes.getData().getAssetId() != null);
 
     }
 

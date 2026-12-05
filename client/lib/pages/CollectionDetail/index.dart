@@ -103,7 +103,7 @@ class _CollectionDetailPageState extends State<CollectionDetailPage> {
                   const SizedBox(height: 8),
                   Row(
                     children: [
-                      NftImage(
+                      CoverImage(
                         url: _item.cover,
                         width: 64,
                         height: 64,
@@ -446,7 +446,7 @@ class _CollectionDetailPageState extends State<CollectionDetailPage> {
                   background: Stack(
                     fit: StackFit.expand,
                     children: [
-                      NftImage(url: _item.cover, fallbackText: _item.name, radius: BorderRadius.zero),
+                      CoverImage(url: _item.cover, fallbackText: _item.name, radius: BorderRadius.zero),
                       const DecoratedBox(
                         decoration: BoxDecoration(
                           gradient: LinearGradient(

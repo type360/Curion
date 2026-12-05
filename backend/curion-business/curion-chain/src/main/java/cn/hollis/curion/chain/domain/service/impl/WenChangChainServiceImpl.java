@@ -167,12 +167,12 @@ public class WenChangChainServiceImpl extends AbstractChainService {
         if (result.getSuccess()) {
             String txHash = result.getData().getString("tx_hash");
             String status = result.getData().getString("status");
-            var nft = (HashMap) result.getData().get("nft");
-            String nftId = (String) nft.get("id");
+            var assetData = (HashMap) result.getData().get("nft");
+            String assetId = (String) assetData.get("id");
 
             ChainResultData data = new ChainResultData();
             data.setTxHash(txHash);
-            data.setNftId(nftId);
+            data.setAssetId(assetId);
             switch (status) {
                 case "0":
                     data.setState(ChainOperateStateEnum.PROCESSING.name());
