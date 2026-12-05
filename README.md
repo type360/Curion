@@ -10,6 +10,27 @@ Curion 是一个基于 **Spring Cloud Alibaba** 的数字藏品交易平台，�
 - **管理端**：藏品管理、盲盒管理、订单管理、用户管理、系统设置
 - **后端服务**：认证、商品、交易、订单、支付、库存、链服务、通知、文件等微服务
 
+## 界面展示
+
+### 用户端
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/client-home.jpg" width="260" alt="用户端首页" /><br />首页</td>
+    <td align="center"><img src="docs/screenshots/client-profile.jpg" width="260" alt="用户端我的" /><br />我的</td>
+  </tr>
+</table>
+
+### 管理端
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/admin-menu.jpg" width="260" alt="管理端功能菜单" /><br />功能菜单</td>
+    <td align="center"><img src="docs/screenshots/admin-dashboard.jpg" width="260" alt="管理端数据看板" /><br />数据看板</td>
+    <td align="center"><img src="docs/screenshots/admin-collections.jpg" width="260" alt="管理端藏品管理" /><br />藏品管理</td>
+  </tr>
+</table>
+
 ## 技术栈
 
 | 模块 | 技术 |
