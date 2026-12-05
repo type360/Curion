@@ -19,6 +19,10 @@ Curion 是一个基于 **Spring Cloud Alibaba** 的数字藏品交易平台，�
 | 前端 | Flutter（用户端 / 管理端） |
 | 部署 | Docker Compose |
 
+## 项目架构
+
+![Curion 系统架构](docs/architecture.svg)
+
 ## 目录结构
 
 ```

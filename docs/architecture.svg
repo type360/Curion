@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+  <rect width="1200" height="860" fill="#ffffff"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+    <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2d3d">Curion 系统架构</text>
+
+    <!-- 客户端层 -->
+    <rect x="40" y="62" width="1120" height="112" rx="14" fill="#eef4ff" stroke="#b9cdf5" stroke-width="1.5"/>
+    <text x="60" y="88" font-size="16" font-weight="700" fill="#2b5bd7">客户端层</text>
+    <rect x="110" y="102" width="300" height="52" rx="10" fill="#ffffff" stroke="#7fa6ee" stroke-width="1.5"/>
+    <text x="260" y="134" text-anchor="middle" font-size="15" fill="#1f2d3d">用户端 App（Flutter）</text>
+    <rect x="450" y="102" width="300" height="52" rx="10" fill="#ffffff" stroke="#7fa6ee" stroke-width="1.5"/>
+    <text x="600" y="134" text-anchor="middle" font-size="15" fill="#1f2d3d">管理端 App（Flutter）</text>
+    <rect x="790" y="102" width="300" height="52" rx="10" fill="#ffffff" stroke="#7fa6ee" stroke-width="1.5"/>
+    <text x="940" y="134" text-anchor="middle" font-size="15" fill="#1f2d3d">Web / H5</text>
+
+    <!-- 接入层 -->
+    <rect x="40" y="192" width="1120" height="112" rx="14" fill="#fff7e6" stroke="#f5d48a" stroke-width="1.5"/>
+    <text x="60" y="218" font-size="16" font-weight="700" fill="#b7791f">接入层</text>
+    <rect x="240" y="232" width="320" height="52" rx="10" fill="#ffffff" stroke="#e8b95a" stroke-width="1.5"/>
+    <text x="400" y="264" text-anchor="middle" font-size="15" fill="#1f2d3d">Nginx 负载均衡</text>
+    <rect x="640" y="232" width="320" height="52" rx="10" fill="#ffffff" stroke="#e8b95a" stroke-width="1.5"/>
+    <text x="800" y="264" text-anchor="middle" font-size="15" fill="#1f2d3d">Spring Cloud Gateway（统一鉴权）</text>
+
+    <!-- 业务服务层 -->
+    <rect x="40" y="322" width="1120" height="200" rx="14" fill="#eafaf1" stroke="#a8dfc0" stroke-width="1.5"/>
+    <text x="60" y="348" font-size="16" font-weight="700" fill="#1e7d52">业务服务层</text>
+    <rect x="75" y="362" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="170" y="394" text-anchor="middle" font-size="14" fill="#1f2d3d">认证服务 auth</text>
+    <rect x="290" y="362" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="385" y="394" text-anchor="middle" font-size="14" fill="#1f2d3d">用户服务 user</text>
+    <rect x="505" y="362" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="600" y="394" text-anchor="middle" font-size="14" fill="#1f2d3d">商品服务 goods</text>
+    <rect x="720" y="362" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="815" y="394" text-anchor="middle" font-size="14" fill="#1f2d3d">交易服务 trade</text>
+    <rect x="935" y="362" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="1030" y="394" text-anchor="middle" font-size="14" fill="#1f2d3d">订单服务 order</text>
+
+    <rect x="75" y="426" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="170" y="458" text-anchor="middle" font-size="14" fill="#1f2d3d">支付服务 pay</text>
+    <rect x="290" y="426" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="385" y="458" text-anchor="middle" font-size="14" fill="#1f2d3d">库存服务 inventory</text>
+    <rect x="505" y="426" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="600" y="458" text-anchor="middle" font-size="14" fill="#1f2d3d">链服务 chain</text>
+    <rect x="720" y="426" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="815" y="458" text-anchor="middle" font-size="14" fill="#1f2d3d">通知服务 notice</text>
+    <rect x="935" y="426" width="190" height="52" rx="10" fill="#ffffff" stroke="#66b98f" stroke-width="1.5"/>
+    <text x="1030" y="458" text-anchor="middle" font-size="14" fill="#1f2d3d">管理服务 admin</text>
+
+    <!-- 中间件与基础服务 -->
+    <rect x="40" y="540" width="1120" height="190" rx="14" fill="#f3ecff" stroke="#ccb8f0" stroke-width="1.5"/>
+    <text x="60" y="566" font-size="16" font-weight="700" fill="#6b3fa0">中间件与基础服务</text>
+    <rect x="75" y="580" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="170" y="612" text-anchor="middle" font-size="14" fill="#1f2d3d">Nacos（注册/配置）</text>
+    <rect x="290" y="580" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="385" y="612" text-anchor="middle" font-size="14" fill="#1f2d3d">Dubbo RPC</text>
+    <rect x="505" y="580" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="600" y="612" text-anchor="middle" font-size="14" fill="#1f2d3d">RocketMQ 消息队列</text>
+    <rect x="720" y="580" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="815" y="612" text-anchor="middle" font-size="14" fill="#1f2d3d">Seata 分布式事务</text>
+    <rect x="935" y="580" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="1030" y="612" text-anchor="middle" font-size="14" fill="#1f2d3d">XXL-JOB 任务调度</text>
+
+    <rect x="182" y="644" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="277" y="676" text-anchor="middle" font-size="14" fill="#1f2d3d">Redis 缓存</text>
+    <rect x="397" y="644" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="492" y="676" text-anchor="middle" font-size="14" fill="#1f2d3d">MySQL 数据库</text>
+    <rect x="612" y="644" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="707" y="676" text-anchor="middle" font-size="14" fill="#1f2d3d">Elasticsearch 搜索</text>
+    <rect x="827" y="644" width="190" height="52" rx="10" fill="#ffffff" stroke="#a985d8" stroke-width="1.5"/>
+    <text x="922" y="676" text-anchor="middle" font-size="14" fill="#1f2d3d">OSS 对象存储</text>
+
+    <!-- 公共组件层 -->
+    <rect x="40" y="748" width="1120" height="82" rx="14" fill="#fdeef0" stroke="#f2b8c0" stroke-width="1.5"/>
+    <text x="60" y="774" font-size="16" font-weight="700" fill="#b03a48">公共组件层</text>
+    <rect x="75" y="786" width="1050" height="36" rx="8" fill="#ffffff" stroke="#e39aa5" stroke-width="1.5"/>
+    <text x="600" y="809" text-anchor="middle" font-size="14" fill="#1f2d3d">cache · config · datasource · lock · es · file · job · limiter · mq · rpc · web</text>
+
+    <!-- 层间箭头 -->
+    <path d="M596 177 L600 190 L604 177 Z" fill="#9aa7b8"/>
+    <path d="M596 307 L600 320 L604 307 Z" fill="#9aa7b8"/>
+    <path d="M596 525 L600 538 L604 525 Z" fill="#9aa7b8"/>
+    <path d="M596 733 L600 746 L604 733 Z" fill="#9aa7b8"/>
+  </g>
+</svg>
