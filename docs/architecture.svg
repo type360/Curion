@@ -17,9 +17,9 @@
     <rect x="40" y="192" width="1120" height="112" rx="14" fill="#fff7e6" stroke="#f5d48a" stroke-width="1.5"/>
     <text x="60" y="218" font-size="16" font-weight="700" fill="#b7791f">接入层</text>
     <rect x="240" y="232" width="320" height="52" rx="10" fill="#ffffff" stroke="#e8b95a" stroke-width="1.5"/>
-    <text x="400" y="264" text-anchor="middle" font-size="15" fill="#1f2d3d">Nginx 负载均衡</text>
+    <text x="400" y="264" text-anchor="middle" font-size="14" fill="#1f2d3d">Spring Cloud Gateway（鉴权 / 路由）</text>
     <rect x="640" y="232" width="320" height="52" rx="10" fill="#ffffff" stroke="#e8b95a" stroke-width="1.5"/>
-    <text x="800" y="264" text-anchor="middle" font-size="15" fill="#1f2d3d">Spring Cloud Gateway（统一鉴权）</text>
+    <text x="800" y="264" text-anchor="middle" font-size="14" fill="#1f2d3d">Nacos + LoadBalancer 负载均衡</text>
 
     <!-- 业务服务层 -->
     <rect x="40" y="322" width="1120" height="200" rx="14" fill="#eafaf1" stroke="#a8dfc0" stroke-width="1.5"/>

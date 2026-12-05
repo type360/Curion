@@ -23,6 +23,8 @@ Curion 是一个基于 **Spring Cloud Alibaba** 的数字藏品交易平台，�
 
 ![Curion 系统架构](docs/architecture.svg)
 
+> 用户端请求经 Spring Cloud Gateway 路由，由 Spring Cloud LoadBalancer 基于 Nacos 将请求分发到多个后端实例；管理端默认直连 `curion-admin` 服务。
+
 ## 目录结构
 
 ```
