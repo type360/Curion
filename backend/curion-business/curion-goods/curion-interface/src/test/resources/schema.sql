@@ -60,7 +60,7 @@ CREATE TABLE IF NOT EXISTS  `held_collection` (
    `gmt_modified` datetime NOT NULL COMMENT '最后更新时间',
    `collection_id` bigint unsigned DEFAULT NULL COMMENT '藏品id',
    `serial_no` varchar(256) DEFAULT NULL COMMENT '藏品编号',
-   `nft_id` varchar(256) DEFAULT NULL COMMENT 'NFT唯一编号',
+   `nft_id` varchar(256) DEFAULT NULL COMMENT '数字藏品唯一编号',
    `pre_id` varchar(128) DEFAULT NULL COMMENT '上一个持有人id',
    `user_id` varchar(128) DEFAULT NULL COMMENT '持有人id',
    `state` varchar(128) DEFAULT NULL COMMENT '状态',

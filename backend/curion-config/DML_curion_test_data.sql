@@ -56,7 +56,7 @@ VALUES (10004, '2024-06-10 13:45:59', '2024-06-15 12:56:48', 'TinFun',
 INSERT INTO `collection` (`id`, `gmt_create`, `gmt_modified`, `name`, `cover`, `class_id`, `price`, `quantity`,
                           `detail`, `saleable_inventory`, `identifier`, `occupied_inventory`, `state`, `create_time`,
                           `sale_time`, `sync_chain_time`, `deleted`, `lock_version`, `creator_id`, `version`)
-VALUES (10005, '2024-06-10 13:45:59', '2024-06-15 12:59:38', 'The Sanctuary NFT',
+VALUES (10005, '2024-06-10 13:45:59', '2024-06-15 12:59:38', 'The Sanctuary',
         'https://raw.seadn.io/files/d76915fff5e09588d78a1c26e7e78f5c.png', 'id1718176436482', 11.180000, 100, null, 99,
         null, 1, 'SUCCEED', '2024-06-10 13:45:59', '2024-06-10 13:45:59', '2024-06-10 13:45:59', 0, 2, null, 1);
 INSERT INTO `collection` (`id`, `gmt_create`, `gmt_modified`, `name`, `cover`, `class_id`, `price`, `quantity`,
@@ -2219,7 +2219,7 @@ INSERT INTO `trade_order_0003` (`id`, `gmt_create`, `gmt_modified`, `order_id`, 
                                 `snapshot_version`)
 VALUES (1008721628651061248, '2024-06-15 12:59:37', '2024-06-15 12:59:38', '1018018419720999280640003', '29',
         'CUSTOMER', '0', 'PLATFORM', 'de4d76fd-7d90-48b3-a1f7-36228b8d20c8', '10005', 'COLLECTION',
-        'https://raw.seadn.io/files/d76915fff5e09588d78a1c26e7e78f5c.png', 'The Sanctuary NFT', 11.180000, 1, 11.180000,
+        'https://raw.seadn.io/files/d76915fff5e09588d78a1c26e7e78f5c.png', 'The Sanctuary', 11.180000, 1, 11.180000,
         'PAID', 11.180000, '2024-06-15 12:59:38', '2024-06-15 12:59:37', null, null, 'MOCK', '1801841976432570368',
         null, 0, 2, 1);
 INSERT INTO `trade_order_0003` (`id`, `gmt_create`, `gmt_modified`, `order_id`, `buyer_id`, `buyer_type`, `seller_id`,

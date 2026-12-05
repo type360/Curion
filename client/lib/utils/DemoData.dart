@@ -12,7 +12,7 @@ class DemoData {
     state: 'ACTIVE',
     certification: true,
     userRole: 'CUSTOMER',
-    inviteCode: 'NFT888',
+    inviteCode: 'CUR888',
     blockChainUrl: 'iaa1w57n8adlxcvgas93c5x4j36msen3uxl0jxg7mg',
     createTime: DateTime(2024, 5, 26, 12, 7),
   );
@@ -58,7 +58,7 @@ class DemoData {
         ),
         CollectionItem(
           id: '10005',
-          name: 'The Sanctuary NFT',
+          name: 'The Sanctuary',
           cover: 'assets/pic/E5F8BB403CF2BE82E6537EA93DA822E0.png',
           price: 11.18,
           quantity: 100,
@@ -226,11 +226,11 @@ class DemoData {
       ];
 
   static List<InviteRankItem> get inviteRanks => const [
-        InviteRankItem(nickName: '藏家_NFT***', inviteCode: 'NFT001', inviteScore: 4280),
-        InviteRankItem(nickName: '星河***', inviteCode: 'NFT017', inviteScore: 3510),
-        InviteRankItem(nickName: '零点***', inviteCode: 'NFT233', inviteScore: 2980),
-        InviteRankItem(nickName: '深海***', inviteCode: 'NFT520', inviteScore: 2210),
-        InviteRankItem(nickName: '极光***', inviteCode: 'NFT666', inviteScore: 1870),
+        InviteRankItem(nickName: '藏家_CUR***', inviteCode: 'CUR001', inviteScore: 4280),
+        InviteRankItem(nickName: '星河***', inviteCode: 'CUR017', inviteScore: 3510),
+        InviteRankItem(nickName: '零点***', inviteCode: 'CUR233', inviteScore: 2980),
+        InviteRankItem(nickName: '深海***', inviteCode: 'CUR520', inviteScore: 2210),
+        InviteRankItem(nickName: '极光***', inviteCode: 'CUR666', inviteScore: 1870),
       ];
 
   static PageResult<T> page<T>(List<T> all, int currentPage, int pageSize) {

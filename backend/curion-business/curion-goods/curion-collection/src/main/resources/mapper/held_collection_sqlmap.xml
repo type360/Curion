@@ -9,7 +9,7 @@
         <result property="gmtModified" column="GMT_MODIFIED"/>
         <result property="collectionId" column="COLLECTION_ID"/>
         <result property="serialNo" column="SERIAL_NO"/>
-        <result property="nftId" column="NFT_ID"/>
+        <result property="nftId" column="nft_id"/>
         <result property="preId" column="PRE_ID"/>
         <result property="userId" column="USER_ID"/>
         <result property="state" column="STATE"/>

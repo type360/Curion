@@ -152,7 +152,7 @@ class _LoginPageState extends State<LoginPage> {
           ),
           const SizedBox(height: 18),
           const Text(
-            '藏品发行 · 库存管理 · 空投投放 · 盲盒运营 · 用户治理，一站式完成 NFT 业务全流程管理。',
+            '藏品发行 · 库存管理 · 空投投放 · 盲盒运营 · 用户治理，一站式完成数字藏品业务全流程管理。',
             style: TextStyle(fontSize: 13.5, height: 1.8, color: Color(0xFF9AA5C4)),
           ),
           const SizedBox(height: 36),

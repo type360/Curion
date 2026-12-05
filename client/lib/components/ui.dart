@@ -18,7 +18,7 @@ class NftImage extends StatelessWidget {
     this.height,
     this.fit = BoxFit.cover,
     this.radius,
-    this.fallbackText = 'NFT',
+    this.fallbackText = '藏品',
   });
 
   @override

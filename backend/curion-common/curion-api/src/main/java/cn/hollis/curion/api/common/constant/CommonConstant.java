@@ -10,7 +10,7 @@ public class CommonConstant {
     /**
      * 应用名称：全大写
      */
-    public static final String APP_NAME_UPPER = "NFTURBO";
+    public static final String APP_NAME_UPPER = "CURION";
 
     /**
      * 分隔符
